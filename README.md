@@ -7,7 +7,7 @@ Gosto de transformar uma ideia em um app que funciona de verdade, do banco de da
 | Projeto | O que é | Tecnologias |
 |---|---|---|
 | [**Lombada**](https://github.com/dev-lucasluz/lombada.app) · [app online](https://lombada-app.meuslivros.workers.dev) | Organiza coleções de livros e mangás. Cadastra a estante por foto ou por voz usando IA. | React, TypeScript, Supabase, Cloudflare Workers |
-| [**Synapse Quiz**](https://github.com/dev-lucasluz/synapse-quiz) · [app online](https://synapse-quiz-ten.vercel.app) | Plataforma de estudo para medicina com repetição espaçada, simulados e ranking. | Next.js, TypeScript, Prisma, Tailwind |
+| [**Synapse Quiz**](https://github.com/dev-lucasluz/synapse-quiz-showcase) · [app online](https://synapse-quiz-ten.vercel.app) | Plataforma de estudo para medicina com repetição espaçada, simulados e ranking. | Next.js, TypeScript, Prisma, Tailwind |
 
 ### Série Olist: dados de ponta a ponta
 Quatro projetos sobre o mesmo dataset público de e-commerce, cada um construído sobre o anterior:
