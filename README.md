@@ -8,7 +8,7 @@ Gosto de transformar uma ideia em um app que funciona de verdade, do banco de da
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
-| [**Synapse Quiz**](https://github.com/dev-lucasluz/synapse-quiz-showcase) · [app online](https://synapsequiz.vercel.app) | Plataforma full-stack & PWA para estudo de medicina com **+9.600 questões comentadas** (+1.690 com imagens, sendo 864 fotos e exames reais), repetição espaçada (SM-2), **gerador de questões por PDF com IA** (DeepSeek + `pdfjs-dist` local), ranking e 6 suítes de testes/CI. | Next.js, React, TypeScript, Prisma, Turso/libSQL, Tailwind CSS |
+| [**Synapse Quiz**](https://github.com/dev-lucasluz/synapse-quiz-showcase) · [app online](https://synapsequiz.vercel.app) | Plataforma full-stack & PWA para estudo de medicina com **+10.000 questões comentadas** (+1.825 com imagens, sendo +1.000 fotos e exames reais), repetição espaçada (SM-2), **gerador de questões por PDF com IA** (DeepSeek + `pdfjs-dist` local), ranking e 6 suítes de testes/CI. | Next.js, React, TypeScript, Prisma, Turso/libSQL, Tailwind CSS |
 | [**Lombada**](https://github.com/dev-lucasluz/lombada.app) · [app online](https://lombada-app.meuslivros.workers.dev) | App web para organizar coleções de livros e mangás com cadastro da estante **por foto e por voz usando IA** (Gemini), autenticação e cota diária por usuário. | React, TypeScript, Supabase/PostgreSQL, Cloudflare Workers |
 
 ### Série Olist: dados de ponta a ponta (+550 mil linhas)
